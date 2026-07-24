@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+.swiftpm/
+*.xcodeproj
+DerivedData/
+*.json.tmp
+
+# Swift diagnostics
+*.dia

@@ -1,0 +1,40 @@
+{
+  "name": "math-agent-v1",
+  "cases": [
+    {
+      "id": "add-simple",
+      "input": "What is 128 + 274?",
+      "expect": { "number": 402, "tools": ["calculator"] }
+    },
+    {
+      "id": "precedence",
+      "input": "Compute 3 + 4 * 5.",
+      "expect": { "number": 23, "tools": ["calculator"] }
+    },
+    {
+      "id": "parentheses",
+      "input": "Evaluate (12 + 8) * 3.",
+      "expect": { "number": 60, "tools": ["calculator"] }
+    },
+    {
+      "id": "division",
+      "input": "What is 144 / 12?",
+      "expect": { "number": 12, "tools": ["calculator"] }
+    },
+    {
+      "id": "mixed",
+      "input": "Calculate 100 - 6 * 7.",
+      "expect": { "number": 58, "tools": ["calculator"] }
+    },
+    {
+      "id": "nested",
+      "input": "Evaluate 2 * (3 + (4 * 5)).",
+      "expect": { "number": 46, "tools": ["calculator"] }
+    },
+    {
+      "id": "contains-answer",
+      "input": "What is 9 * 9?",
+      "expect": { "number": 81, "contains": "answer", "tools": ["calculator"] }
+    }
+  ]
+}
